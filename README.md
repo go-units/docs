@@ -14,7 +14,7 @@ will be validated against, with one page per planned package: `units` and
 `constants`.
 
 A [Hugo](https://gohugo.io/) site with the [tannevaled/hextra](https://github.com/tannevaled/hextra)
-fork of the [Hextra](https://github.com/imfing/hextra) theme (pinned to v0.16.0),
+fork of the [Hextra](https://github.com/imfing/hextra) theme (pinned to v0.26.0),
 built the same way as the [go-bignum documentation](https://github.com/go-bignum/docs),
 with go-units' branding.
 
@@ -45,7 +45,7 @@ old version's pages stay published beside the new one.
 | `layouts/_partials/custom/content-begin.html` | the outdated-version banner (reads `versions.json`) |
 | `layouts/_partials/favicons.html` | the brand's favicons |
 | `assets/css/custom.css` | the brand olive as Hextra's primary colour, the table headers |
-| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.16.0 |
+| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.26.0 |
 | `branding` | submodule: [go-units/brand](https://github.com/go-units/brand) (the mark, its PNGs and ICO) |
 | `scripts/publish-version.sh` | puts one build into a `gh-pages` checkout and rewrites `versions.json`, `latest` and the root redirect |
 
